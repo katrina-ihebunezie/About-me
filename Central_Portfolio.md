@@ -1,3 +1,5 @@
+Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
+
 # Public Health Systems and Public Safety Portfolio
 
 This portfolio showcases projects at the intersection of artificial intelligence, behavioural science and health systems. It demonstrates technical depth, social impact and systems-level thinking.
