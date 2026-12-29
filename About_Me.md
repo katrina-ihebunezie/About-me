@@ -1,5 +1,3 @@
-Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
-
 # About Me
 I am an interdisciplinary data engineer specialising in AI, machine learning and advanced statistical methods to promote equitable, gender-sensitive healthcare access, particularly for underserved populations.  My work combines these tools with health systems science to address complex challenges in chronic disease management and mental health.  I focus on policy evaluation, service design and enhancing system resilience in LMICs.  By developing AI-driven solutions, I aim to bridge technical innovation with health policy, emphasising algorithmic fairness.  Additionally, I apply game theory to analyse the strategic behavior of health system actors within digital health ecosystems.
 
