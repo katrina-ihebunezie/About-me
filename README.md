@@ -46,21 +46,24 @@ R, Python, Streamlit, WebRTC, audio signal processing / acoustic feature extract
 
 # Certifications & Training:
 - **AI & Statistics**:  
-  - Game Theory – Stanford University (2025)  
-  - Bayesian Statistics – UC Santa Cruz (2025)  
-  - Bias & Discrimination in AI – Université de Montréal / Microsoft (2025)  
+  - Game Theory – Stanford University (2026)  
+  - Bayesian Statistics – UC Santa Cruz (2026)  
+  - Bias & Discrimination in AI – Université de Montréal / Microsoft (2026)  
   - Data Scientist Professional - Data Camp (2025)
   - AI Development - Data Camp (2024)  
   - Python for Scientists - Royal Society of Chemistry (2023)  
 - **Public Health & Social Analysis**:  
   - Public Health Analyst Programme (2022)  
-  - Applied Social Network Analysis – University of Michigan (2025)  
+  - Applied Social Network Analysis – University of Michigan (2026)  
   - Statistical Methods for Public Health - Public Health England (2009)  
-- **Technical Foundations**:  
+- **Technical Foundations**:
+  - SQL: Foundation and Advanced (2026)
+  - Power BI (2026)
   - Accelerated SQL Server Integration Services (2013)  
   - Excel VBA (2009)
 - **Project Management**:
-  - PMP, PMI-ACP, PSM (2025)  
+  - Analytical Programme Management (2026)
+  - PMP, PMI-ACP (2025)  
 
 # [Publications](https://github.com/ihe-k/Publications/blob/main/README.md)
 
